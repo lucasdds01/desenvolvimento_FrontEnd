@@ -1,0 +1,88 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  background-color: #FFF8F0;
+  color: #333;
+}
+
+header {
+  background-color: #FADADD;
+  padding: 1rem;
+  padding: 2rem 2rem;
+  text-align: center;
+  height: fit-content;
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+.logo {
+  position: relative;
+  display: block;
+  top: 4rem; 
+  transform: translateY(-50%);
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.header-content h1{
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+}
+
+.header-spacer {
+  width: 135px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5D4037;
+  font-weight: bold;
+}
+
+.btn {
+  background-color: #5D4037;
+  color: #FFF;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.destaques {
+  padding: 2rem;
+}
+
+.produtos {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.produto img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #5D4037;
+  color: #FFF;
+  text-align: center;
+  padding: 1rem;
+}
