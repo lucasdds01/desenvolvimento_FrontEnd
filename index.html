@@ -9,10 +9,10 @@
 <body>
   <header>
     <img src="img/logo.png" alt="Logo Vó Nena" class="logo" width="150" height="150" />
-    <div class = "header-content">
-      <h1>Doces artesanais com sabor de infância</h1>
+    <div class="header-content">
+      <h1 id="tituloPrincipal">Doces artesanais com sabor de infância</h1>
       <p>Feitos com carinho e ingredientes selecionados</p>
-      <a href="cardapio.html" class="btn">Ver Cardápio</a>
+      <a href="cardapio.html" class="btn" id="botaoCardapio">Ver Cardápio</a>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
@@ -26,17 +26,15 @@
   </header>
 
   <main>
-    
-
     <section class="destaques">
       <h2>Favoritos da Semana</h2>
       <div class="produtos">
         <div class="produto">
-          <img src="img/brigadeiro.jpg" alt="Brigadeiro gourmet" />
+          <img src="img/brigadeiro.jpg" alt="Brigadeiro gourmet" id="fotoBrigadeiro" />
           <h3>Brigadeiro Gourmet</h3>
         </div>
         <div class="produto">
-          <img src="img\bolo de cenoura.jpg" alt="Bolo de cenoura" />
+          <img src="img\bolo de cenoura.jpg" alt="Bolo de cenoura" id="fotoBolo" />
           <h3>Bolo de Cenoura</h3>
         </div>
       </div>
@@ -47,5 +45,54 @@
     <p>&copy; 2025 Delícias da Vó Nena</p>
     <a href="https://wa.me/5599999999999">WhatsApp</a>
   </footer>
+
+  <script>
+    const botaoCardapio = document.querySelector("#botaoCardapio");
+    const tituloPrincipal = document.querySelector("#tituloPrincipal");
+
+    botaoCardapio.onclick = function() {
+      tituloPrincipal.innerHTML = "Cardápio Especial Aberto! 🍰";
+      tituloPrincipal.style.color = "#8B4513";
+    }
+
+    const campoBusca = document.querySelector("#campoBusca");
+    const mensagem = document.querySelector("#mensagem");
+
+    const buscaSection = document.createElement('div');
+    buscaSection.innerHTML = `
+      <input id="campoBusca" placeholder="Buscar doces..." style="padding: 0.5rem; margin: 1rem; border-radius: 5px; border: 1px solid #5D4037;">
+      <p id="mensagem" style="color: #5D4037; font-weight: bold;"></p>
+    `;
+    document.querySelector('.destaques').prepend(buscaSection);
+
+    campoBusca.oninput = function() {
+      if(campoBusca.value.length > 0) {
+        mensagem.innerHTML = "Olá! Procurando por: " + campoBusca.value + "? Temos opções deliciosas!";
+      } else {
+        mensagem.innerHTML = "";
+      }
+    }
+
+    const fotoBrigadeiro = document.querySelector("#fotoBrigadeiro");
+    const fotoBolo = document.querySelector("#fotoBolo");
+
+    fotoBrigadeiro.onmouseover = function() {
+      fotoBrigadeiro.style.transform = "scale(1.05)";
+      fotoBrigadeiro.style.transition = "transform 0.3s ease";
+    }
+    fotoBrigadeiro.onmouseout = function() {
+      fotoBrigadeiro.style.transform = "scale(1)";
+    }
+
+    fotoBolo.onmouseover = function() {
+      fotoBolo.style.transform = "scale(1.05)";
+      fotoBolo.style.transition = "transform 0.3s ease";
+      fotoBolo.style.border = "3px solid #FADADD";
+    }
+    fotoBolo.onmouseout = function() {
+      fotoBolo.style.transform = "scale(1)";
+      fotoBolo.style.border = "none";
+    }
+  </script>
 </body>
 </html>
