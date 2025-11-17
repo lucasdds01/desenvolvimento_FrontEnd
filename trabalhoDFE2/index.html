@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Delícias da Vó Nena - Doces artesanais com sabor de infância. Brigadeiros, bolos e sobremesas caseiras." />
+  <meta name="keywords" content="doces, artesanal, brigadeiro, bolo, sobremesa, caseiro" />
+  <title>Delícias da Vó Nena - Doces Artesanais</title>
+  
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/acessibilidade.css" />
+  
+  <link rel="preload" href="css/style.css" as="style" />
+  <link rel="preload" href="js/componentes.js" as="script" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+  
+  <div id="header-container"></div>
+  <div id="nav-container"></div>
+
+  <main id="main-content" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h2 id="hero-title" class="visually-hidden">Bem-vindo às Delícias da Vó Nena</h2>
+        <p class="hero-subtitle">Descubra o sabor autêntico dos doces que marcaram sua infância</p>
+      </div>
+    </section>
+
+    <section class="destaques" aria-labelledby="destaques-title">
+      <div class="container">
+        <h2 id="destaques-title">Favoritos da Semana</h2>
+        <div class="produtos-grid" role="list">
+          <div class="produto" role="listitem">
+            <img src="img/brigadeiro.jpg" alt="Brigadeiro gourmet com granulado fino" id="fotoBrigadeiro" />
+            <h3>Brigadeiro Gourmet</h3>
+            <p>Chocolate 70% cacau com granulado artesanal</p>
+          </div>
+          <div class="produto" role="listitem">
+            <img src="img/bolo-de-cenoura.jpg" alt="Bolo de cenoura com cobertura de chocolate" id="fotoBolo" />
+            <h3>Bolo de Cenoura</h3>
+            <p>Massa fofinha com cobertura de chocolate belga</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="busca-interativa" aria-labelledby="busca-title">
+      <div class="container">
+        <h2 id="busca-title" class="visually-hidden">Buscar Doces</h2>
+        <div class="busca-container">
+          <label for="campoBusca" class="busca-label">O que você está procurando?</label>
+          <input type="text" id="campoBusca" placeholder="Digite o nome do doce..." aria-describedby="ajuda-busca" />
+          <span id="ajuda-busca" class="ajuda-texto">Ex: brigadeiro, bolo, cupcake</span>
+          <p id="mensagemBusca" class="mensagem-dinamica" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido" 
+     class="whatsapp-float" 
+     target="_blank" 
+     rel="noopener"
+     aria-label="Fale conosco no WhatsApp">
+    <img src="img\icones\whatsapp.png" alt="" width="24" height="24">
+  </a>
+
+  <script src="js/componentes.js"></script>
+  <script src="js/interacoes.js"></script>
+  <script src="js/menu-mobile.js"></script>
+</body>
+</html>
